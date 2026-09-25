@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="115" viewBox="0 0 1000 115" role="img" aria-label="Learn, lab, break, trace, defend, repeat">
+  <style>
+    @keyframes flow {to {stroke-dashoffset:-40}}
+    @keyframes glow {0%,100% {fill:#A0BADD} 50% {fill:#58A6FF}}
+    .flow {animation:flow 2s linear infinite}
+    .word {animation:glow 3s ease-in-out infinite}
+    @media (prefers-reduced-motion:reduce) {.flow,.word {animation:none}}
+  </style>
+  <rect x="1" y="1" width="998" height="113" rx="12" fill="#080F1F" stroke="#263D60"/>
+  <path class="flow" d="M72 82H928" stroke="#58A6FF" stroke-opacity=".5" stroke-dasharray="5 15"/>
+  <g font-family="Consolas,monospace" font-size="19" text-anchor="middle" fill="#A0BADD">
+    <text class="word" x="90" y="51">LEARN</text><text x="172" y="51" fill="#456C9F">→</text>
+    <text class="word" style="animation-delay:.5s" x="254" y="51">LAB</text><text x="336" y="51" fill="#456C9F">→</text>
+    <text class="word" style="animation-delay:1s" x="418" y="51">BREAK</text><text x="500" y="51" fill="#456C9F">→</text>
+    <text class="word" style="animation-delay:1.5s" x="582" y="51">TRACE</text><text x="664" y="51" fill="#456C9F">→</text>
+    <text class="word" style="animation-delay:2s" x="746" y="51">DEFEND</text><text x="828" y="51" fill="#456C9F">→</text>
+    <text class="word" style="animation-delay:2.5s" x="910" y="51">REPEAT</text>
+  </g>
+</svg>
+
