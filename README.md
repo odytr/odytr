@@ -1,60 +1,50 @@
-<div align="center">
-
-<div align="center">
-  <img 
-    src="https://readme-typing-svg.herokuapp.com/?lines=odytr&font=Jersey+10&center=true&width=600&height=100&color=F5F5F5&vCenter=true&size=80&pause=10000&repeat=true"
-    alt="odytr"
-  />
-</div>
-
-
-  
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.herokuapp.com/?lines=Cybersecurity;CTF+Player;SOC+Analyst;Network+Defender;Blue+Team;DFIR;&font=Fira%20Code&center=true&width=500&height=50&color=33cc33&vCenter=true&size=25" alt="Typing SVG" />
-  </a>
-
-  <p align="center">
-    <b>Security</b> • <b>Networking</b> • <b>Blue Team</b> • <b>SOC</b>   
-  </p>
+<p align="center">
+  <img src="assets/banner.svg" width="100%" alt="odytr — Break it. Trace it. Defend it. Cybersecurity, Blue Team, and DFIR." />
+</p>
 
 <p align="center">
-  I break it to learn it. Currently focused on Blue Team operations, Cloud, Security labs, and CTFs.
+  <a href="https://linkedin.com/in/odytr">LinkedIn</a> &nbsp; / &nbsp;
+  <a href="https://medium.com/@odytr">Write-ups</a> &nbsp; / &nbsp;
+  <a href="https://discord.gg/odytr">Discord</a>
 </p>
-  
-  <p align="center">
-    <a href="https://discord.gg/odytr">
-      <img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" />
-    </a>
-    <a href="https://linkedin.com/in/odytr">
-      <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
-    </a>
-    <a href="https://medium.com/@odytr">
-      <img src="https://img.shields.io/badge/Medium-12100E?style=for-the-badge&logo=medium&logoColor=white" />
-    </a>
-  </p>
 
-</div>
+<br>
+
+### `01 / whoami`
+
+I break it to learn it. Then I figure out how to defend it.
+
+Cybersecurity enthusiast and CTF player focused on **Blue Team operations**, **network defense**, and **digital forensics & incident response**. Currently exploring cloud security and building hands-on security labs.
+
+```text
+odytr@lab:~$ cat current-focus
+
+  [01]  BLUE TEAM       Logs → investigation → detection
+  [02]  NETWORKS        Packets, protocols, and suspicious traffic
+  [03]  CLOUD          Learning how to secure what I build
+  [04]  CTFs           Break. Understand. Document. Repeat.
+```
+
+### `02 / toolkit`
+
+| Area | Tools & technologies |
+| :--- | :--- |
+| **Detection & monitoring** | Splunk · Elastic Stack · Wazuh |
+| **Network analysis** | Wireshark · Nmap |
+| **Security labs** | Kali Linux · Metasploit |
+| **Code & scripting** | Python · Bash · Java |
+| **Infrastructure & data** | AWS · Docker · Git · MySQL |
+
+### `03 / in the lab`
+
+- **Blue Team operations** — exploring alerts, investigations, and detection workflows.
+- **Cloud security** — learning through practical labs.
+- **CTFs & security labs** — turning challenges into lessons I can use.
+
+<br>
 
 ---
 
-### Tech Stack
-
-<div align="center">
-
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
-![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)
-![Bash](https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnu-bash&logoColor=white)
-![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white)
-![Splunk](https://img.shields.io/badge/splunk-%23000000.svg?style=for-the-badge&logo=splunk&logoColor=white)
-![Elastic](https://img.shields.io/badge/Elastic_Stack-005571?style=for-the-badge&logo=elasticsearch&logoColor=white)
-![Wazuh](https://img.shields.io/badge/Wazuh-00B0F0?style=for-the-badge&logo=wazuh&logoColor=white)
-![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white)
-![Kali](https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white)
-![Nmap](https://img.shields.io/badge/Nmap-000000?style=for-the-badge&logo=nmap&logoColor=white)
-
-![Metasploit](https://img.shields.io/badge/Metasploit-333333?style=for-the-badge&logo=metasploit&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white)
-![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
-![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white)
-  
-</div>
+<p align="center">
+  <samp>Stay curious. Follow the evidence.</samp>
+</p>
