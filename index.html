@@ -1,98 +1,261 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <title>odytr | Portfolio</title>
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-  <style>
-    body {
-      margin: 0;
-      font-family: "Segoe UI", Tahoma, sans-serif;
-      background: #0d1117;
-      color: #c9d1d9;
-    }
-
-    header {
-      text-align: center;
-      padding: 60px 20px;
-    }
-
-    h1 {
-      font-size: 2.5rem;
-      color: #58a6ff;
-    }
-
-    h2 {
-      color: #58a6ff;
-      border-bottom: 1px solid #30363d;
-      padding-bottom: 5px;
-    }
-
-    .container {
-      max-width: 900px;
-      margin: auto;
-      padding: 20px;
-    }
-
-    .card {
-      background: #161b22;
-      padding: 20px;
-      margin: 15px 0;
-      border-radius: 10px;
-      transition: 0.3s;
-    }
-
-    .card:hover {
-      transform: translateY(-5px);
-      box-shadow: 0 0 15px rgba(88,166,255,0.2);
-    }
-
-    a {
-      color: #58a6ff;
-      text-decoration: none;
-    }
-
-    .badge {
-      display: inline-block;
-      background: #21262d;
-      padding: 5px 10px;
-      border-radius: 5px;
-      margin: 5px 5px 0 0;
-      font-size: 0.8rem;
-    }
-
-    footer {
-      text-align: center;
-      padding: 30px;
-      color: #8b949e;
-      font-size: 0.9rem;
-    }
-
-    .status {
-      color: #f1c40f;
-      font-weight: bold;
-    }
-  </style>
+<meta charset="utf-8">
+<title>Ahmed Al-Dherasi portfolio</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Ahmed Al-Dherasi (odytr). Blue team, SOC and DFIR. Projects, certifications and writing.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&display=swap">
+<style>
+:root{color-scheme:light dark;--teal:#0e7490;--ink:#0c0f15;--sky:#1fa3bf;--bg:light-dark(#fff,#0c0f15);--fg:light-dark(#0f172a,#f1f5f9);--link:light-dark(#0e7490,#4cc3da)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:64px}
+body{margin:0;background:var(--bg);color:var(--fg);font:17px/1.55 Archivo,"Helvetica Neue",Arial,sans-serif;overflow-x:clip}
+.band{padding:clamp(56px,8vw,112px) max(5vw,16px)}.in{max-width:1240px;margin:auto}
+h2{font-size:clamp(34px,5vw,60px);line-height:1.02;font-weight:800;font-stretch:112%;letter-spacing:-.02em;margin:0 0 16px;text-wrap:balance}
+h3{font-size:22px;line-height:1.2;margin:0 0 6px;font-weight:700}
+p{margin:0 0 16px;max-width:62ch}a{color:inherit;text-underline-offset:4px}
+button{font:inherit;color:inherit;cursor:pointer}:focus-visible{outline:3px solid var(--sky);outline-offset:3px}
+.btn{display:inline-flex;align-items:center;min-height:46px;padding:0 20px;border:2px solid currentColor;border-radius:99px;background:none;font-weight:650;text-decoration:none;transition:transform .2s}.btn:hover{transform:translateY(-3px)}
+.row{display:flex;flex-wrap:wrap;gap:12px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
 </head>
-
 <body>
 
-<header>
-  <h1>odytr</h1>
-  <p>Security Analyst</p>
-  <p class="status">Portfolio In Progress...</p>
+<style>
+nav{position:sticky;top:0;z-index:5;background:var(--ink);color:#f1f5f9}
+nav div{display:flex;align-items:center;gap:clamp(14px,3vw,32px);height:56px;padding:0 max(5vw,16px);overflow-x:auto;scrollbar-width:none}
+nav a{flex:none;text-decoration:none;font-weight:600;font-size:15px;padding:12px 0}nav a:first-child{font-weight:850;font-stretch:120%;font-size:19px;margin-right:auto}nav a:hover{text-decoration:underline}
+#bar{position:absolute;left:0;bottom:0;height:3px;width:100%;background:var(--sky);transform:scaleX(0);transform-origin:left}
+#top{position:relative;background:var(--ink);color:#f1f5f9;height:calc(100svh - 56px);min-height:600px;max-height:940px;overflow:hidden;touch-action:pan-y}
+#comb{position:absolute;inset:0;width:100%;height:100%;display:block;cursor:crosshair}
+.hi{position:absolute;inset:auto max(5vw,16px) clamp(28px,6vh,64px);pointer-events:none}.hi a,.hi button{pointer-events:auto}
+h1{margin:0 0 18px;font-size:clamp(50px,7.8vw,124px);line-height:.88;letter-spacing:-.035em;font-weight:850;font-stretch:88%}
+h1 span{display:block;white-space:nowrap}h1 i{font-style:normal;display:inline-block}
+.hi p{font-size:clamp(18px,1.7vw,22px);line-height:1.4;max-width:34ch;font-weight:500}
+.hi .deg{font-weight:750;color:#7fd3e4;margin-bottom:8px}.solid{background:#f1f5f9;color:var(--ink);border-color:#f1f5f9}
+@media(max-width:480px){nav div{gap:12px}nav a{font-size:14px}nav a:first-child{font-size:16px}}
+</style>
+<nav aria-label="Sections"><div><a href="#top">odytr</a><a href="#projects">Projects</a><a href="#certs">Certifications</a><a href="#writing">Writing</a><a href="#contact">Contact</a></div><span id="bar"></span></nav>
+
+<header id="top" data-s="Intro">
+<canvas id="comb" role="img" aria-label="A honeycomb trap that ripples when incoming connections hit it"></canvas>
+<div class="hi">
+<h1 aria-label="Ahmed Al-Dherasi"><span aria-hidden="true">Ahmed</span><span aria-hidden="true">Al-Dherasi</span></h1>
+<p class="deg">BSc in Cybersecurity, top of my class</p>
+<p>Blue team, SOC and digital forensics. I build traps, read the logs and write down what I find.</p>
+<div class="row"><a class="btn solid" href="#projects">See the work</a><button class="btn" id="wave" type="button">Attack the trap</button></div>
+</div>
 </header>
 
-<div class="container">
+<main>
+<style>
+#projects{--mbg:light-dark(#f6f7f9,#0c0f15);--pan:light-dark(#fff,#141820);--mfg:light-dark(#0f172a,#f1f5f9);--mq:light-dark(#475569,#94a3b8);--cy:light-dark(#0e7490,#22b8d6);--ml:light-dark(#0f172a24,#94a3b833);background:var(--mbg);color:var(--mfg)}#projects .small{color:var(--mq)}#projects .panel{background:var(--pan);border:1px solid var(--ml);border-radius:14px;padding:clamp(18px,2.6vw,32px)}#projects :focus-visible{outline-color:var(--cy)}
+.award{display:inline-flex;align-items:center;gap:16px;background:var(--pan);border:1px solid var(--cy);border-radius:14px;padding:14px 22px 14px 18px;margin:6px 0 24px;color:var(--mfg)}.award svg{flex:none;width:36px;color:var(--cy);transition:transform .4s}.award:hover svg{transform:rotate(-10deg) scale(1.12)}.award p{margin:0;font-size:16px}.award b{display:block;font-size:19px;line-height:1.25}
+.nums{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px;margin:40px 0 14px}.nums b{display:block;font-size:clamp(32px,5.4vw,74px);line-height:1;font-weight:800;font-stretch:80%;color:var(--cy);font-variant-numeric:tabular-nums}
+.small{font-size:14px;color:#94a3b8}
+.pipe{display:flex;gap:0;position:relative}.pipe button{flex:1;background:none;border:0;padding:34px 4px 10px;position:relative;font-weight:650;font-size:16px;text-align:left}
+.pipe button::before{content:"";position:absolute;left:0;right:0;top:12px;height:2px;background:var(--ml)}.pipe button::after{content:"";position:absolute;left:0;top:3px;width:20px;height:20px;background:var(--pan);border:2px solid var(--cy);border-radius:50%;transition:background .2s,transform .2s}
+.pipe button[aria-pressed=true]::after{background:var(--cy);transform:scale(1.25)}
+#pk{position:absolute;top:8px;left:0;width:10px;height:10px;border-radius:50%;background:#fff;z-index:1;pointer-events:none}
+#pd{min-height:3.2em;font-size:19px;margin:10px 0 0}
+.duo{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:clamp(24px,5vw,72px);align-items:center;margin-top:64px}
+.term{background:var(--pan);border:1px solid var(--ml);border-radius:14px;padding:20px;font:15px/1.6 ui-monospace,Menlo,Consolas,monospace;height:300px;overflow:auto;white-space:pre-wrap;overflow-wrap:anywhere;margin:0}
+.term b{color:var(--cy);font-weight:400}
+.keys{margin:18px 0}.keys button{min-height:44px;padding:0 14px;border-radius:8px;border:1px solid var(--mq);background:none;font:15px ui-monospace,Menlo,Consolas,monospace}.keys button[aria-pressed=true]{background:#0e7490;color:#fff;border-color:#0e7490}
+@media(max-width:760px){.nums{grid-template-columns:1fr 1fr}.duo{grid-template-columns:minmax(0,1fr)}.pipe{flex-direction:column}.pipe button{padding:12px 0 12px 36px;min-height:46px}.pipe button::before{left:9px;right:auto;top:0;bottom:0;width:2px;height:auto}.pipe button::after{top:13px}#pk{left:5px}}
+</style>
+<section id="projects" class="band" data-s="Mirage"><div class="in">
+<h2>Mirage</h2>
+<div class="award"><svg viewBox="0 0 40 48" aria-hidden="true"><path d="M11 27l-5 19 14-7 14 7-5-19z" fill="currentColor" opacity=".55"/><path d="M20 1l15 8.700v17.300l-15 8.700-15-8.700v-17.300z" fill="currentColor"/><path d="M13 18.500l5 5 9-10" fill="none" stroke="var(--pan)" stroke-width="3.500" stroke-linecap="round" stroke-linejoin="round"/></svg><p><b>Ali Al-Qarm Award for Best Graduation Project</b>Joint first place, Faculty of Science and IT, 2026</p></div>
+<p>A self-hosted honeypot platform, built as a team graduation project. It exposes fake services to the internet, records what attackers do and turns it into readable threat reports.</p>
+<div class="nums panel"><div><b data-n="12" data-u="M+">12M+</b>events recorded</div><div><b data-n="112" data-u="K+">112K+</b>IP addresses seen</div><div><b data-n="176" data-u="">176</b>countries</div><div><b data-n="1600" data-u="+">1,600+</b>malware samples</div></div>
+<p class="small">As of late September 2026. More than 30,000 of those IPs connected directly to a honeypot.</p>
 
-  
+<div class="panel" style="margin-top:36px"><div class="pipe" id="pipe"><span id="pk"></span></div>
+<p id="pd" aria-live="polite"></p></div>
 
-</div>
+<div class="duo"><div>
+<h3>Pick a password bots got in with</h3>
+<p>Over 60 days the SSH trap logged 87,036 login attempts and accepted 3,727. These pairs were among them.</p>
+<div class="row keys" id="keys"></div>
+</div><pre class="term" id="term" tabindex="0" aria-label="Simulated attacker session"></pre></div>
+<div class="row" style="margin-top:40px"><a class="btn" href="https://github.com/odytr/mirage">Mirage on GitHub</a><a class="btn" href="https://medium.com/@odytr/i-left-a-fake-server-open-on-the-internet-here-is-what-attackers-did-to-it-cc2d5afdca1b">Read what it caught</a></div>
+</div></section>
 
-<footer>
- 
-</footer>
+<style>
+#waraqi{background:#1f6f5c;color:#fff;overflow:hidden}#waraqi .duo{margin-top:0}
+.demo{position:relative;background:#fff;color:#14362e;border-radius:4px 44px 4px 4px;padding:clamp(20px,3vw,36px);transform:rotate(1.5deg);box-shadow:-18px 16px 0 #a9c8bf,-36px 32px 0 #185647;transition:transform .4s}.demo:hover,.demo:focus-within{transform:none}
+.demo label{font-weight:650;display:block;margin-bottom:6px}.demo input{width:100%;font:22px/1.4 Archivo,Tahoma,Arial,sans-serif;padding:10px 14px;border:2px solid #1f6f5c;border-radius:8px;background:#fff;color:#14362e;margin-bottom:14px}
+.demo .row button{min-height:44px;padding:0 16px;border-radius:99px;border:2px solid #1f6f5c;background:none;font-size:18px}.demo .row button:hover{background:#dcebe6}
+#res{list-style:none;margin:18px 0 0;padding:0}#res li{display:flex;justify-content:space-between;gap:12px;padding:10px 12px;border-top:1px solid #1f6f5c40;font-size:20px;transition:background .25s,opacity .25s;opacity:.55}#res li.on{background:#bfe0d6;opacity:1}#res small{font-size:15px}
+</style>
+<section id="waraqi" class="band" data-s="Waraqi"><div class="in duo"><div>
+<h2>Waraqi <span lang="ar">ورقي</span></h2>
+<p>An offline desktop archive for paperwork in Arabic and English. Drop in a photo or PDF, it reads the text and makes it searchable. No account, no server.</p>
+<p>Built for the JOSA Reclaim Hackathon with Tauri, SQLite and Tesseract.</p>
+<a class="btn" href="https://github.com/odytr/waraqi">Waraqi on GitHub</a>
+</div><div class="demo">
+<label for="q">Search it, spelled any way you like</label>
+<input id="q" dir="auto" value="ايجار" autocomplete="off" spellcheck="false">
+<div class="row" id="sug"></div>
+<ul id="res"></ul>
+<p style="margin:14px 0 0;font-size:15px">Runs Waraqi's own text normalizer on sample words.</p>
+</div></div></section>
 
+<style>
+#secsight{background:#000;color:#fff}#secsight :focus-visible{outline-color:#fff}
+.src{display:flex;flex-wrap:wrap;gap:10px;margin:0;padding:0;list-style:none}.src li{border:2px solid #fff;border-radius:10px;padding:12px 18px;font-weight:650;font-size:clamp(17px,2vw,24px);transition:.2s}.src li:hover{background:#fff;color:#000;transform:translateY(-5px) rotate(-2deg)}
+.src li{animation:bob 4s ease-in-out infinite;animation-delay:calc(var(--i)*-.55s)}@keyframes bob{50%{translate:0 -7px}}
+</style>
+<section id="secsight" class="band" data-s="SecSight"><div class="in duo" style="margin-top:0"><div>
+<h2>SecSight</h2>
+<p>A self-hosted workspace for investigating threats and triaging incidents. It checks indicators in bulk, runs YARA rules, analyzes packet captures and exports the findings.</p>
+</div><div><h3 style="margin-bottom:16px">Intelligence sources it draws on</h3><ul class="src" id="src"></ul></div></div></section>
+
+<style>
+.certs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(12px,1.6vw,22px);margin:36px 0 0;padding:0;list-style:none}
+#certs{background:#0c0f15;color:#f1f5f9}
+.cert{--rx:0deg;--ry:0deg;background:#141820;color:#f1f5f9;border:1px solid #94a3b833;border-radius:16px;padding:clamp(16px,2vw,28px);transform:perspective(800px) rotateX(var(--rx)) rotateY(var(--ry));transition:transform .2s,box-shadow .2s}
+.cert:hover{border-color:#1fa3bf;box-shadow:0 18px 36px #0008}.cert img{display:block;width:100%;height:clamp(130px,16vw,210px);object-fit:contain;margin-bottom:22px;transition:transform .25s}.cert:hover img{transform:scale(1.06)}
+.cert b{display:block;font-size:clamp(19px,2vw,26px);line-height:1.1;font-weight:800}.cert span{display:block;font-size:15px;line-height:1.35;margin:6px 0;color:#94a3b8}.cert i{font-style:normal;font-weight:650;font-size:15px}
+@media(max-width:860px){.certs{grid-template-columns:1fr 1fr}}
+.tools{border-block:1px solid #94a3b855;margin-top:clamp(48px,7vw,88px);overflow:hidden;display:flex}.tools ul{flex:none;display:flex;margin:0;padding:18px 0;list-style:none;animation:run 32s linear infinite}.tools:hover ul{animation-play-state:paused}.tools li{padding:0 26px;font-size:clamp(24px,3.4vw,42px);font-weight:750;font-stretch:115%;white-space:nowrap}@keyframes run{to{transform:translateX(-100%)}}
+@media (prefers-reduced-motion:reduce){.tools ul{flex:1;flex-wrap:wrap}.tools ul+ul{display:none}}
+</style>
+<section id="certs" data-s="Certifications" style="padding:clamp(56px,8vw,112px) 0">
+<div style="padding:0 max(5vw,16px)"><div class="in"><h2>Certifications</h2><ul class="certs" id="certl"></ul></div></div>
+<div class="tools" id="tools" aria-label="Tools I work with"></div>
+</section>
+
+<style>
+#writing{padding-top:clamp(24px,3vw,40px)}.art{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);background:var(--teal);color:#fff;text-decoration:none;border-radius:20px;overflow:hidden;margin-top:24px}
+.art div{padding:clamp(24px,4vw,56px)}.art strong{display:block;font-size:clamp(28px,4vw,50px);line-height:1.04;font-weight:800;margin-bottom:18px;text-wrap:balance}.art u{font-weight:650;text-underline-offset:5px}
+.art svg{width:100%;height:100%;min-height:220px;display:block;background:var(--ink)}.art line{animation:hit 2.4s ease-in infinite;animation-delay:calc(var(--i)*-.4s)}@keyframes hit{from{transform:translateX(-170px)}80%,to{transform:none}}.art path{transition:fill .3s}.art:hover .o{fill:var(--sky)}
+.red{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.6fr);gap:24px;margin-top:clamp(56px,7vw,96px);padding-top:28px;border-top:2px solid var(--fg)}.red a{color:var(--link)}
+@media(max-width:700px){.art,.red{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="writing" class="band" data-s="Writing"><div class="in">
+<h2>Writing</h2>
+<a class="art" href="https://medium.com/@odytr/i-left-a-fake-server-open-on-the-internet-here-is-what-attackers-did-to-it-cc2d5afdca1b"><div><strong>I left a honeypot on the internet. Here is what attackers did to it.</strong><p>How I built Mirage, what it caught, and the mistakes I made along the way.</p><p>October 2026, 11 min read</p><u>Read on Medium</u></div>
+<svg viewBox="0 0 300 300" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><g stroke="#f1f5f9" stroke-width="2" stroke-linecap="round"><line style="--i:0" x1="64" x2="98" y1="112" y2="112"/><line style="--i:2" x1="54" x2="98" y1="150" y2="150"/><line style="--i:4" x1="70" x2="98" y1="188" y2="188"/></g><path class="o" d="M180 60l78 45v90l-78 45-78-45v-90z" fill="#0e7490"/><path d="M180 105l39 22.500v45l-39 22.500-39-22.500v-45z" fill="#0c0f15"/></svg></a>
+<div class="red"><h3>RedX core team</h3><p>I run digital forensics workshops and write CTF challenges with <a href="https://redx.site">RedX</a>, a cybersecurity team that builds learning paths and hosts competitions.</p></div>
+</div></section>
+
+<style>
+#contact{background:var(--ink);color:#f1f5f9}
+#map{width:100%;height:clamp(180px,24vw,280px);display:block;margin:28px 0 14px}
+.links{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));margin-top:56px;border-top:2px solid #f1f5f9}.links>*{padding:22px 0;font-size:clamp(22px,3vw,36px);font-weight:750;text-decoration:none;transition:.2s}.links a:hover{color:#4cc3da;transform:translateX(8px)}.links small{display:block;font-size:15px;font-weight:450;color:#94a3b8}
+@media(max-width:700px){.links{grid-template-columns:1fr 1fr}}
+</style>
+<section id="contact" class="band" data-s="Contact"><div class="in">
+<h2>You were logged too</h2>
+<p id="sess">This is your path through the page, replayed the way Mirage replays an attacker's session.</p>
+<canvas id="map" role="img" aria-label="Replay of your pointer path across the page sections"></canvas>
+<div class="row" style="align-items:center"><button class="btn" id="again" type="button">Replay my visit</button><span class="small">Drawn in your browser. Nothing is stored or sent.</span></div>
+<div class="links"><a href="https://www.linkedin.com/in/dherasi/">LinkedIn<small>dherasi</small></a><a href="https://github.com/odytr">GitHub<small>odytr</small></a><a href="https://medium.com/@odytr">Medium<small>@odytr</small></a><span>Discord<small>odytr</small></span></div>
+</div></section>
+</main>
+
+<script>
+{
+const $=i=>document.getElementById(i),still=matchMedia('(prefers-reduced-motion:reduce)').matches,TAU=Math.PI*2;
+const fit=c=>{const r=c.getBoundingClientRect(),d=Math.min(devicePixelRatio||1,2);c.width=r.width*d;c.height=r.height*d;const x=c.getContext('2d');x.setTransform(d,0,0,d,0,0);return[x,r.width,r.height]};
+const seen=(el,f)=>new IntersectionObserver(e=>f(e[e.length-1].isIntersecting)).observe(el);
+
+/* name: letters widen near the pointer */
+const letters=[];
+document.querySelectorAll('h1 span').forEach(s=>{s.innerHTML=[...s.textContent].map(c=>`<i>${c}</i>`).join('');letters.push(...s.children)});
+if(!still&&matchMedia('(hover:hover)').matches)$('top').addEventListener('pointermove',e=>{
+  const b=letters.map(l=>l.getBoundingClientRect());
+  letters.forEach((l,i)=>{const d=Math.hypot(e.clientX-b[i].x-b[i].width/2,e.clientY-b[i].y-b[i].height/2),k=Math.max(0,1-d/260);l.style.fontStretch=88+k*37+'%';l.style.fontWeight=850-k*350})});
+
+/* honeycomb trap: raised cells that ripple when something hits them */
+{
+const cv=$('comb');let g,W,H,R,cx,cy,m,cells=[],shots=[],waves=[],mx=-999,my=-999,on=true,T=0;
+const path=(x,y,r)=>{g.beginPath();for(let i=0;i<6;i++)g.lineTo(x+r*Math.sin(i*TAU/6),y-r*Math.cos(i*TAU/6));g.closePath()};
+const mix=(a,b,k)=>`rgb(${a.map((v,i)=>Math.round(v+(b[i]-v)*k))})`,LO=[24,31,42],HI=[20,132,160];
+const size=()=>{[g,W,H]=fit(cv);m=W<760;R=m?Math.min(W/11,H/20):Math.min(W/25,H/13.5);cx=m?W*.6:W*.79;cy=m?H*.27:H*.48;cells=[];
+  for(let r=-5;r<=5;r++)for(let q=-5;q<=5;q++)if(Math.abs(q+r)<=5)cells.push({x:cx+R*1.732*(q+r/2),y:cy+R*1.5*r,e:0,h:0,o:Math.max(Math.abs(q),Math.abs(r),Math.abs(q+r))});paint()};
+const paint=()=>{g.clearRect(0,0,W,H);
+  for(const c of cells){const up=c.e*R*.42,y=c.y-up,k=Math.min(1,c.h),f=c.o===5?.35:c.o===4?.75:1;g.globalAlpha=f;
+    g.fillStyle='#05070b';path(c.x,c.y+R*.2,R*.93);g.fill();
+    g.fillStyle=mix([14,19,27],[8,74,92],k);for(let j=0;j<=1;j+=.25){path(c.x,y+(up+R*.14)*(1-j),R*.92);g.fill()}
+    const G=g.createLinearGradient(c.x-R,y-R,c.x+R,y+R),n=Math.min(1,k+c.e*.18);G.addColorStop(0,mix([42,52,67],[58,176,203],n));G.addColorStop(1,mix(LO,HI,n));
+    g.fillStyle=G;path(c.x,y,R*.92);g.fill();g.strokeStyle=mix([62,74,92],[150,222,236],n);g.lineWidth=1;g.stroke()}
+  g.globalAlpha=1;g.lineCap='round';
+  for(const s of shots){const k=s.t*s.t,l=Math.max(0,k-.16),x=s.x+(s.c.x-s.x)*k,y=s.y+(s.c.y-s.y)*k,X=s.x+(s.c.x-s.x)*l,Y=s.y+(s.c.y-s.y)*l,G=g.createLinearGradient(X,Y,x,y);
+    G.addColorStop(0,'rgba(241,245,249,0)');G.addColorStop(1,'rgba(241,245,249,.85)');g.strokeStyle=G;g.lineWidth=1.500;g.beginPath();g.moveTo(X,Y);g.lineTo(x,y);g.stroke()}};
+const shoot=(c,d=0)=>{const a=m?-Math.PI*(.05+Math.random()*.9):-1.9+Math.random()*3.6,D=Math.max(W,H)*.75;c=c||cells[Math.random()*cells.length|0];shots.push({c,x:c.x+Math.cos(a)*D,y:c.y+Math.sin(a)*D,t:-d})};
+const step=()=>{if(on&&!document.hidden){T++;if(T%48===0)shoot();
+  shots=shots.filter(s=>{s.t+=.016;if(s.t<1)return true;s.c.h=1;waves.push({x:s.c.x,y:s.c.y,r:0});return false});
+  waves=waves.filter(w=>(w.r+=R*.11)<R*8);
+  for(const c of cells){let t=.16+.16*Math.sin(T*.014+c.x*.009+c.y*.012);
+    for(const w of waves){const d=(Math.hypot(c.x-w.x,c.y-w.y)-w.r)/(R*1.1);if(d>-2&&d<2){const v=Math.exp(-d*d*2)*(1-w.r/(R*8));t+=v*.8;c.h=Math.max(c.h,v*.45)}}
+    t+=Math.max(0,1-Math.hypot(mx-c.x,my-c.y)/(R*3.200))*.9;c.e+=(Math.min(1.5,t)-c.e)*.13;c.h*=.972}
+  shotsDraw()}requestAnimationFrame(step)};
+const shotsDraw=()=>{const all=shots;shots=all.filter(s=>s.t>0);paint();shots=all};
+size();new ResizeObserver(size).observe(cv);seen(cv,v=>on=v);if(!still)step();
+$('top').addEventListener('pointermove',e=>{const r=cv.getBoundingClientRect();mx=e.clientX-r.x;my=e.clientY-r.y});$('top').addEventListener('pointerleave',()=>mx=my=-999);
+const calm=()=>{cells.forEach(c=>c.h=Math.random()<.35?.9:0);paint()};
+cv.addEventListener('click',e=>{if(still)return calm();const r=cv.getBoundingClientRect(),x=e.clientX-r.x,y=e.clientY-r.y;let c=cells[0];for(const k of cells)if(Math.hypot(k.x-x,k.y-y)<Math.hypot(c.x-x,c.y-y))c=k;c.h=1;waves.push({x:c.x,y:c.y,r:0})});
+$('wave').onclick=()=>{if(still)return calm();if(shots.length<60)for(let i=0;i<22;i++)shoot(null,i*.055)};
+}
+
+/* figures count up once */
+if(!still)document.querySelectorAll('[data-n]').forEach(b=>{const o=new IntersectionObserver(e=>{if(!e[0].isIntersecting)return;o.disconnect();const t0=performance.now(),f=t=>{const k=Math.min(1,Math.max(0,(t-t0)/1100));b.textContent=Math.round(b.dataset.n*(1-(1-k)**3)).toLocaleString('en-US')+b.dataset.u;if(k<1)requestAnimationFrame(f)};requestAnimationFrame(f)});o.observe(b)});
+
+/* pipeline */
+{
+const S=[['Trap','Cowrie, Dionaea, Honeyd and a decoy VPN page pose as real services.'],['Capture','Zeek records the network traffic and Suricata checks it for known attacks.'],['Store','Logstash puts every log into one format, and Elasticsearch keeps it searchable.'],['Enrich','Each attacker IP is scored against outside threat intelligence. Files go through YARA rules.'],['Analyze','A language model writes up each attacker, groups campaigns and drafts Sigma rules.'],['Review','A web portal shows a live attack map, session replays and packet downloads.']];
+const p=$('pipe');let cur=0,auto=!still,vis=false;S.forEach(([n],i)=>{const b=document.createElement('button');b.type='button';b.textContent=n;b.onclick=()=>{auto=false;pick(i)};p.append(b)});
+const bs=[...p.querySelectorAll('button')],pick=i=>{cur=i;bs.forEach((b,j)=>b.setAttribute('aria-pressed',j===i));$('pd').textContent=S[i][1];const b=bs[i],k=$('pk'),v=getComputedStyle(p).flexDirection==='column';k.style.transition='transform .7s cubic-bezier(.5,0,.2,1)';k.style.transform=v?`translateY(${b.offsetTop+10}px)`:`translateX(${b.offsetLeft+5}px)`};
+pick(0);seen(p,v=>vis=v);setInterval(()=>{if(auto&&vis)pick((cur+1)%6)},2800);addEventListener('resize',()=>pick(cur));
+$('pd').setAttribute('aria-live',still?'polite':'off');
+}
+
+/* attacker session */
+{
+const K=['root/password','admin/123456','root/1234','root/root','root/toor'],T=$('term');let run=0;
+const lines=k=>[['b',`login: ${k.replace('/','  password: ')}`],['','accepted, inside a fake server'],...(k===K[0]?[['b','$ uname'],['b','$ cat /proc/cpuinfo'],['b','$ lspci'],['','The bot checks what machine it landed on,\nthen tries to fetch its payload.']]:[['','About 6 in 10 accepted logins never ran a command.\nThey asked to forward traffic through the server instead.']]),['','\nEverything above goes into the log.']];
+const play=async k=>{const me=++run;T.textContent='';[...$('keys').children].forEach(b=>b.setAttribute('aria-pressed',b.textContent===k));
+  for(const[t,s]of lines(k)){const e=document.createElement(t||'span');T.append(e);if(still){e.textContent=s+'\n';continue}for(const c of s){if(me!==run)return;e.textContent+=c;await new Promise(r=>setTimeout(r,t?38:12))}e.textContent+='\n';await new Promise(r=>setTimeout(r,320));if(me!==run)return}};
+K.forEach(k=>{const b=document.createElement('button');b.type='button';b.textContent=k;b.onclick=()=>play(k);$('keys').append(b)});
+let first=true;seen(T,v=>{if(v&&first){first=false;play(K[0])}});
+}
+
+/* Waraqi: same rules as src/lib/arabic.js */
+{
+const norm=t=>t.replace(/[\u064B-\u0652\u0670]/g,'').replace(/\u0640/g,'').replace(/[\u0622\u0623\u0625\u0671]/g,'\u0627').replace(/\u0649/g,'\u064A').replace(/\u0629/g,'\u0647').replace(/[\u0660-\u0669]/g,d=>String.fromCharCode(d.charCodeAt(0)-0x0630)).replace(/\s+/g,' ').trim().toLowerCase();
+const D=[['إيجار','rent'],['مُسْتَشْفَى','hospital'],['١٥٠٠','1500'],['Passport','English works too']],q=$('q');
+D.forEach(([w,m])=>{const l=document.createElement('li');l.innerHTML=`<span dir="auto">${w}</span><small>${m}</small>`;$('res').append(l)});
+const go=()=>{const n=norm(q.value);[...$('res').children].forEach((l,i)=>l.classList.toggle('on',!!n&&norm(D[i][0]).startsWith(n)))};
+['ايجار','مستشفي','1500','passport'].forEach(w=>{const b=document.createElement('button');b.type='button';b.textContent=w;b.onclick=()=>{q.value=w;go()};$('sug').append(b)});q.oninput=go;go();
+}
+
+$('src').innerHTML=['VirusTotal','Shodan','AbuseIPDB','AlienVault OTX','GreyNoise','MalwareBazaar','NIST NVD','CISA KEV'].map((s,i)=>`<li style="--i:${i}">${s}</li>`).join('');
+$('certl').innerHTML=[['btl1','BTL1','Blue Team Level 1, Security Blue Team',2026],['ejpt','eJPT','Junior Penetration Tester, INE Security',2026],['ceh','CEH','Certified Ethical Hacker, EC-Council',2025],['aws','AWS','Certified Cloud Practitioner',2023]].map(c=>`<li class="cert"><img src="assets/certs/${c[0]}.webp" alt="${c[1]} badge"><b>${c[1]}</b><span>${c[2]}</span><i>${c[3]}</i></li>`).join('');
+if(!still)document.querySelectorAll('.cert').forEach(h=>{h.onpointermove=e=>{const r=h.getBoundingClientRect();h.style.setProperty('--ry',((e.clientX-r.x)/r.width-.5)*16+'deg');h.style.setProperty('--rx',(.5-(e.clientY-r.y)/r.height)*16+'deg')};h.onpointerleave=()=>h.removeAttribute('style')});
+const tl='<ul>'+['Splunk','Elastic Stack','Wazuh','Wireshark','Nmap','Metasploit','Python','Bash','Docker','Linux','AWS'].map(t=>`<li>${t}</li>`).join('')+'</ul>';$('tools').innerHTML=tl+tl.replace('<ul','<ul aria-hidden="true"');
+
+/* visit replay */
+{
+const P=[],C=['#475569','#0e7490','#1f6f5c','#ffffff','#cbd5e1','#0e7490','#334155'],t0=Date.now(),mv=$('map');let lx=innerWidth/2,ly=innerHeight/2,tok=0,last=0;
+const add=()=>{const n=Date.now();if(n-last<60)return;last=n;P.push([(ly+scrollY)/document.documentElement.scrollHeight,lx/innerWidth]);if(P.length>4000)P.splice(0,1000)};
+addEventListener('pointermove',e=>{lx=e.clientX;ly=e.clientY;add()},{passive:true});addEventListener('scroll',()=>{$('bar').style.transform=`scaleX(${scrollY/Math.max(1,document.documentElement.scrollHeight-innerHeight)})`;add()},{passive:true});add();
+const show=()=>{const me=++tok,[g,W,H]=fit(mv),all=document.documentElement.scrollHeight,s=Math.round((Date.now()-t0)/1000),pts=P.slice(),A=[...document.querySelectorAll('[data-s]')].map(e=>{const r=e.getBoundingClientRect();return[(r.top+scrollY)/all*W,r.height/all*W,e.dataset.s]});
+  const n=A.filter(a=>pts.some(p=>p[0]*W>=a[0]&&p[0]*W<a[0]+a[1])).length;
+  $('sess').textContent=`${s<60?s+' seconds':Math.floor(s/60)+' min '+s%60+' s'}, ${n} of ${A.length} sections visited. This is your path, replayed the way Mirage replays an attacker's session.`;
+  const base=()=>{g.clearRect(0,0,W,H);A.forEach((a,i)=>{g.fillStyle=C[i];g.fillRect(a[0],0,a[1]-3,H);g.fillStyle=i===3||i===4?'#0c0f15':'#fff';g.font='600 14px Archivo,sans-serif';if(g.measureText(a[2]).width<a[1]-16)g.fillText(a[2],a[0]+8,H-12);else{g.save();g.translate(a[0]+a[1]/2+3,H-10);g.rotate(-Math.PI/2);g.fillText(a[2],0,0);g.restore()}})};
+  const draw=k=>{base();const m=Math.max(1,Math.floor(pts.length*k));for(const[c,w]of[['#0c0f15',6],['#fff',2.500]]){g.strokeStyle=c;g.lineWidth=w;g.lineJoin='round';g.beginPath();for(let i=0;i<m;i++)g.lineTo(pts[i][0]*W,10+pts[i][1]*(H-20));g.stroke()}const e=pts[m-1];g.fillStyle='#fff';g.beginPath();g.arc(e[0]*W,10+e[1]*(H-20),7,0,TAU);g.fill();g.strokeStyle='#0c0f15';g.lineWidth=3;g.stroke()};
+  if(still)return draw(1);const a=performance.now(),f=t=>{if(me!==tok)return;const k=Math.min(1,Math.max(0,(t-a)/3500));draw(k);if(k<1)requestAnimationFrame(f)};requestAnimationFrame(f)};
+let once=true,w=0;seen(mv,v=>{if(v&&once){once=false;show()}});$('again').onclick=show;
+new ResizeObserver(()=>{const n=mv.clientWidth;if(n!==w){if(w&&!once)show();w=n}}).observe(mv);
+}
+}
+</script>
 </body>
 </html>
