@@ -7,6 +7,8 @@
 </p>
 
 <p align="center">
+  <a href="https://odytr.github.io/odytr/"><img src="https://img.shields.io/badge/Portfolio-1f4e8c?style=flat-square" height="28" alt="Portfolio" /></a>
+  <a href="https://majorclash.tech/"><img src="https://img.shields.io/badge/MajorClash-1f4e8c?style=flat-square" height="28" alt="MajorClash" /></a>
   <a href="https://www.linkedin.com/in/dherasi/"><img src="https://img.shields.io/badge/LinkedIn-0a1628?style=flat-square&logo=linkedin&logoColor=58a6ff&labelColor=0a1628&color=0a1628" height="28" alt="LinkedIn" /></a>
   <a href="https://medium.com/@odytr"><img src="https://img.shields.io/badge/Medium-0a1628?style=flat-square&logo=medium&logoColor=58a6ff&labelColor=0a1628&color=0a1628" height="28" alt="Medium" /></a>
   <img src="https://img.shields.io/badge/Discord-odytr-1f4e8c?style=flat-square&logo=discord&logoColor=58a6ff&labelColor=0a1628" height="28" alt="Discord: odytr" />
