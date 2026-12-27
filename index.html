@@ -87,22 +87,24 @@ h1 span{display:block;white-space:nowrap}h1 i{font-style:normal;display:inline-b
 </div></section>
 
 <style>
-#majorclash{background:#24128a;color:#fff}#majorclash .duo{margin-top:0}
-.duel{background:#120a45;border-radius:22px;padding:clamp(18px,2.6vw,32px)}
-.ring{position:relative;display:flex;align-items:flex-end;justify-content:space-between;max-width:420px;margin:0 auto 18px}.bot{width:32%;max-width:120px;animation:idle 3s ease-in-out infinite}#b2{animation-delay:-1.5s}@keyframes idle{50%{translate:0 -6px}}
+#majorclash{--mint:#8fffd2;color:#f5f7ff;background:radial-gradient(60% 95% at 18% 55%,#0b6f69,transparent),radial-gradient(55% 95% at 88% 50%,#a63f0d,transparent),#070a14}#majorclash .duo{margin-top:0}#majorclash h2{font-stretch:125%;font-weight:900}
+#majorclash .btn{border-color:var(--mint);color:var(--mint);border-radius:8px;background:#06201d}
+.duel{background:#07110f;border:1px solid #8fffd288;padding:clamp(16px,2.4vw,28px);clip-path:polygon(18px 0,100% 0,100% calc(100% - 18px),calc(100% - 18px) 100%,0 100%,0 18px)}
+.ring{position:relative;display:flex;align-items:flex-end;justify-content:space-between;padding:18px 5% 14px;margin-bottom:18px;overflow:hidden;border-radius:8px;background:linear-gradient(100deg,#07403d,#0fae9f 44%,#e4e7ee 49.500%,#e4e7ee 50.500%,#e2571b 56%,#4d1a0b)}
+.bot{display:block;width:30%;max-width:138px;filter:drop-shadow(0 8px 10px #0008);animation:idle 3s ease-in-out infinite}#b2{animation-delay:-1.5s}@keyframes idle{50%{translate:0 -6px}}
 .bot.hit{animation:hitb .5s}@keyframes hitb{20%{transform:translateX(9px) rotate(7deg)}50%{transform:translateX(-7px) rotate(-6deg)}80%{transform:translateX(4px)}}
-#score{align-self:center;font-size:clamp(34px,5vw,54px);font-weight:850;font-variant-numeric:tabular-nums}
-#beam{position:absolute;top:66%;left:27%;width:46%;height:8px;border-radius:8px;opacity:0;transform:scaleX(0)}#beam.r{background:#2dd4bf;transform-origin:left;animation:beam .55s}#beam.l{background:#f472a5;transform-origin:right;animation:beam .55s}@keyframes beam{0%{opacity:1;transform:scaleX(0)}60%{opacity:1;transform:scaleX(1)}100%{opacity:0;transform:scaleX(1)}}
-#dq{font-size:20px;font-weight:700;line-height:1.3;margin:0 0 14px;max-width:none}#da{display:grid;gap:8px}#da button{text-align:left;min-height:46px;padding:9px 16px;border:2px solid #4a3bb0;border-radius:12px;background:#1f1564;font-size:16px;line-height:1.3;transition:border-color .2s,background .2s}#da button:not(:disabled):hover{border-color:#a79cf5}#da .ok{background:#0f766e;border-color:#2dd4bf}#da .no{background:#9d2458;border-color:#f472a5}#da button:disabled{cursor:default}
+#score{align-self:center;background:#070a14;padding:6px 16px;border-radius:8px;white-space:nowrap;font-size:clamp(26px,4vw,42px);line-height:1.1;font-weight:850;font-variant-numeric:tabular-nums}
+#beam{position:absolute;top:72%;left:31%;width:38%;height:8px;border-radius:8px;opacity:0;transform:scaleX(0)}#beam.r{background:var(--mint);transform-origin:left;animation:beam .55s}#beam.l{background:#ff9ccb;transform-origin:right;animation:beam .55s}@keyframes beam{0%{opacity:1;transform:scaleX(0)}60%{opacity:1;transform:scaleX(1)}100%{opacity:0;transform:scaleX(1)}}
+#dq{font-size:20px;font-weight:700;line-height:1.3;margin:0 0 14px;max-width:none}#da{display:grid;gap:8px}#da button{text-align:left;min-height:46px;padding:9px 16px;border:1px solid #3d5f59;border-radius:8px;background:#0d1a1c;font-size:16px;line-height:1.3;transition:border-color .2s,background .2s}#da button:not(:disabled):hover{border-color:var(--mint)}#da .ok{background:#0b6f69;border-color:var(--mint)}#da .no{background:#8f340b;border-color:#ff8a4c}#da button:disabled{cursor:default}
 #dn{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between;min-height:50px;margin-top:14px}#dn p{margin:0;font-size:15px;flex:1 1 200px}#majorclash :focus-visible{outline-color:#fff}
 </style>
 <section id="majorclash" class="band" data-s="MajorClash"><div class="in duo"><div>
 <h2>MajorClash</h2>
-<p>Live quiz duels for IT students and professionals. Send a friend the link, and you both race through the same questions while your robots trade shots.</p>
-<p>More than 3,800 questions across cybersecurity, computer science, software engineering and AI. Free, with no account needed.</p>
+<p>Quiz duels for IT students and professionals. Answer right and your robot fires. Miss and the other one fires back.</p>
+<p>Play the bot or send a friend a link. More than 3,800 questions across cybersecurity, computer science, software engineering and AI. Free, with no account needed.</p>
 <a class="btn" href="https://majorclash.tech/">Play at majorclash.tech</a>
 </div><div class="duel">
-<div class="ring"><svg id="b1" class="bot" viewBox="0 0 120 150" aria-hidden="true"><g stroke="#120a45" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"><ellipse cx="60" cy="143" rx="38" ry="5" fill="#120a45" stroke="none" opacity=".5"/><path d="M60 24V10" /><circle cx="60" cy="8" r="6" fill="#2dd4bf"/><path d="M42 116v18M78 116v18" stroke="#7c6fd6" stroke-width="12"/><rect x="28" y="128" width="28" height="12" rx="6" fill="#2dd4bf"/><rect x="64" y="128" width="28" height="12" rx="6" fill="#2dd4bf"/><path d="M34 92q-16 4-18 18M86 92q16 4 18 18" fill="none" stroke="#7c6fd6" stroke-width="10"/><circle cx="16" cy="112" r="10" fill="#2dd4bf"/><circle cx="104" cy="112" r="10" fill="#2dd4bf"/><rect x="32" y="80" width="56" height="42" rx="18" fill="#2dd4bf"/><circle cx="60" cy="101" r="12" fill="#120a45"/><circle class="core" cx="60" cy="101" r="5" fill="#fff" stroke="none"/><rect x="18" y="24" width="84" height="60" rx="20" fill="#2dd4bf"/><rect x="29" y="38" width="62" height="34" rx="13" fill="#120a45" stroke="none"/></g><g fill="#fff"><rect x="42" y="47" width="8" height="15" rx="4"/><rect x="70" y="47" width="8" height="15" rx="4"/></g></svg><span id="score" aria-live="polite">0 : 0</span><svg id="b2" class="bot" viewBox="0 0 120 150" aria-hidden="true"><g stroke="#120a45" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"><ellipse cx="60" cy="143" rx="38" ry="5" fill="#120a45" stroke="none" opacity=".5"/><path d="M26 32L22 4l24 20zM94 32L98 4 74 24z" fill="#f472a5"/><path d="M42 116v18M78 116v18" stroke="#7c6fd6" stroke-width="12"/><rect x="28" y="128" width="28" height="12" rx="6" fill="#f472a5"/><rect x="64" y="128" width="28" height="12" rx="6" fill="#f472a5"/><path d="M34 92q-16 4-18 18M86 92q16 4 18 18" fill="none" stroke="#7c6fd6" stroke-width="10"/><circle cx="16" cy="112" r="10" fill="#f472a5"/><circle cx="104" cy="112" r="10" fill="#f472a5"/><rect x="32" y="80" width="56" height="42" rx="18" fill="#f472a5"/><circle cx="60" cy="101" r="12" fill="#120a45"/><circle class="core" cx="60" cy="101" r="5" fill="#fff" stroke="none"/><rect x="18" y="24" width="84" height="60" rx="20" fill="#f472a5"/><rect x="29" y="38" width="62" height="34" rx="13" fill="#120a45" stroke="none"/></g><g fill="#fff"><path d="M40 49l14 7-14 3zM80 49l-14 7 14 3z"/></g></svg><span id="beam"></span></div>
+<div class="ring"><img id="b1" class="bot" src="assets/majorclash/drx0.webp" alt="DRX0, your robot"><span id="score" aria-live="polite">0 : 0</span><img id="b2" class="bot" src="assets/majorclash/orbit.webp" alt="Orbit, the rival robot"><span id="beam"></span></div>
 <p id="dq"></p><div id="da"></div>
 <div id="dn"><p id="dx" aria-live="polite"></p><button class="btn" id="dgo" type="button" hidden>Next</button></div>
 </div></div></section>
@@ -259,14 +261,14 @@ const go=()=>{const n=norm(q.value);[...$('res').children].forEach((l,i)=>l.clas
 
 /* sample duel */
 {
-const Q=[['A text says your parcel is stuck until you pay at parce1-post.top. Your move?',['Pay the small fee quickly','Reply and ask who sent it',"Delete it, then check the courier's own site"],2,'The address uses the number 1 in place of the letter L.'],['Which port does HTTPS use by default?',['22','443','3389'],1,'HTTPS is HTTP inside TLS, on TCP port 443.'],['Which command allows HTTPS through ufw?',['sudo ufw allow 443/tcp','sudo ufw deny 443/tcp','sudo ufw status'],0,'It opens TCP port 443 for incoming traffic.']];
+const Q=[['A text says your parcel is stuck until you pay at parce1-post.top. Your move?',['Pay the small fee quickly','Reply and ask who sent it',"Delete it, then check the courier's own site"],2,'The address uses the number 1 in place of the letter L.'],['Which port does HTTPS use by default?',['22','443','3389'],1,'HTTPS is HTTP inside TLS, on TCP port 443.'],['Which command allows HTTPS through ufw?',['sudo ufw allow 443/tcp','sudo ufw deny 443/tcp','sudo ufw status'],0,'It opens TCP port 443 for incoming traffic.'],['Which service turns a domain name into an IP address?',['DHCP','DNS','NTP'],1,'DNS resolves names to addresses.'],['What does SHA-256 produce?',['A fixed-length hash','An encrypted file you can decrypt','A compressed archive'],0,'The output is always 256 bits, whatever the input size.']];
 let i=0,a=0,b=0;
 const fx=(e,c)=>{e.classList.remove('r','l','hit');void e.getBoundingClientRect();e.classList.add(c)};
-const ask=()=>{$('dq').textContent=Q[i][0];$('da').textContent='';$('dx').textContent=`Round ${i+1} of 3`;$('dgo').hidden=true;$('score').textContent=`${a} : ${b}`;
+const ask=()=>{$('dq').textContent=Q[i][0];$('da').textContent='';$('dx').textContent='First to three hits wins.';$('dgo').hidden=true;$('score').textContent=`${a} : ${b}`;
   Q[i][1].forEach((t,j)=>{const x=document.createElement('button');x.type='button';x.textContent=t;x.onclick=()=>{const ok=j===Q[i][2];ok?a++:b++;[...$('da').children].forEach((y,k)=>{y.disabled=true;if(k===Q[i][2])y.className='ok'});if(!ok)x.className='no';
-    fx($('beam'),ok?'r':'l');setTimeout(()=>fx($(ok?'b2':'b1'),'hit'),still?0:260);$('score').textContent=`${a} : ${b}`;$('dx').textContent=(ok?'Hit. ':'Missed. ')+Q[i][3]+(i===2?(a>b?' You win.':' Rival wins.'):'');$('dgo').textContent=i===2?'Rematch':'Next';$('dgo').hidden=false};$('da').append(x)})};
+    fx($('beam'),ok?'r':'l');setTimeout(()=>fx($(ok?'b2':'b1'),'hit'),still?0:260);$('score').textContent=`${a} : ${b}`;$('dx').textContent=(ok?'Hit. ':'Missed. ')+Q[i][3]+(a>2?' You win.':b>2?' Orbit wins.':'');$('dgo').textContent=a>2||b>2?'Rematch':'Next';$('dgo').hidden=false};$('da').append(x)})};
 $('b1').addEventListener('animationend',()=>$('b1').classList.remove('hit'));$('b2').addEventListener('animationend',()=>$('b2').classList.remove('hit'));
-$('dgo').onclick=()=>{if(i===2)i=a=b=0;else i++;ask();$('da').firstChild.focus({preventScroll:true})};ask();
+$('dgo').onclick=()=>{if(a>2||b>2)i=a=b=0;else i++;ask();$('da').firstChild.focus({preventScroll:true})};ask();
 }
 
 $('src').innerHTML=['VirusTotal','Shodan','AbuseIPDB','AlienVault OTX','GreyNoise','MalwareBazaar','NIST NVD','CISA KEV'].map((s,i)=>`<li style="--i:${i}">${s}</li>`).join('');
@@ -276,7 +278,7 @@ const tl='<ul>'+['Splunk','Elastic Stack','Wazuh','Wireshark','Nmap','Metasploit
 
 /* visit replay */
 {
-const P=[],C=['#475569','#0e7490','#4c35c9','#1f6f5c','#ffffff','#cbd5e1','#0e7490','#334155'],t0=Date.now(),mv=$('map');let lx=innerWidth/2,ly=innerHeight/2,tok=0,last=0;
+const P=[],C=['#475569','#0e7490','#c2410c','#1f6f5c','#ffffff','#cbd5e1','#0e7490','#334155'],t0=Date.now(),mv=$('map');let lx=innerWidth/2,ly=innerHeight/2,tok=0,last=0;
 const add=()=>{const n=Date.now();if(n-last<60)return;last=n;P.push([(ly+scrollY)/document.documentElement.scrollHeight,lx/innerWidth]);if(P.length>4000)P.splice(0,1000)};
 addEventListener('pointermove',e=>{lx=e.clientX;ly=e.clientY;add()},{passive:true});addEventListener('scroll',()=>{$('bar').style.transform=`scaleX(${scrollY/Math.max(1,document.documentElement.scrollHeight-innerHeight)})`;add()},{passive:true});add();
 const show=()=>{const me=++tok,[g,W,H]=fit(mv),all=document.documentElement.scrollHeight,s=Math.round((Date.now()-t0)/1000),pts=P.slice(),A=[...document.querySelectorAll('[data-s]')].map(e=>{const r=e.getBoundingClientRect();return[(r.top+scrollY)/all*W,r.height/all*W,e.dataset.s]});
